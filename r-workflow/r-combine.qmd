@@ -178,7 +178,7 @@ bps_conus_full_att <- fread("inputs/LF20_BPS_220.csv") %>%
   rename(BpS_Value_Original = VALUE) %>%
   select(-R, -G, -B, -RED, -GREEN, -BLUE)
 
-evt_conus_full_att <- fread("inputs/LF23_EVT_240.csv") %>%
+evt_conus_full_att <- fread("inputs/LF2025_EVT.csv") %>%
   rename(EVT_Value_Original = VALUE) %>%
   select(-R, -G, -B, -RED, -GREEN, -BLUE)
 

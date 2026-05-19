@@ -135,7 +135,7 @@ weighted_summary <- df_cleaned %>%
 print(weighted_summary)
 
 # Optional: Save to file
-write_csv(weighted_summary, "../Outputs/Weighted_FRI_Summary.csv")
+write_csv(weighted_summary, "outputs/Weighted_FRI_Summary.csv")
 ```
 
 ## What next?

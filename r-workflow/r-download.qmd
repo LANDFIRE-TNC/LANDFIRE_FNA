@@ -68,10 +68,10 @@ download_landfire_data <- function(products, aoi, projection, resolution, path, 
 aoi <- st_read("inputs/boundary.shp", quiet = TRUE)
 aoi <- getAOI(aoi)
 
-products <- c("200BPS", "240EVT")
+products <-  c("LF2020_BPS", "LF2025_EVT") # make sure to check version names and to use the most recent version of the datasets
 projection <- 5070
 resolution <- 30
-email <- "youremail@email.com"  # Replace with your email
+email <- "youremail@email.com"  # Replace with your email address. LANDFIRE APIv2 requires a valid email address.
 
 save_file <- tempfile(fileext = ".zip")
 
@@ -231,7 +231,7 @@ plot(EVT_Raster)
 EVT_Raster <- as.factor(EVT_Raster)
 
 # Load the EVT attribute data
-evt_conus_att <- fread("inputs/LF23_EVT_240.csv")
+evt_conus_att <- fread("inputs/LF2025_EVT.csv")
 
 # Get frequency as a matrix
 evt_freq_matrix <- freq(EVT_Raster)
