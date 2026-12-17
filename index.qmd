@@ -21,6 +21,10 @@ format: html
 :::
 
 ::: flex-logo
+<img src="images/WFS.png" alt="US Wildland Fire Service logo"/>
+:::
+
+::: flex-logo
 <img src="images/LANDFIRE.png" alt="LANDFIRE program logo"/>
 :::
 :::::::
